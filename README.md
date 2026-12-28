@@ -1,25 +1,88 @@
-# fitmate-fitness-tracker.
-A web application to track workouts, fitness goals and personal progress. 
+# 🏋️ FitMate – AI-Powered Fitness Tracker
 
+FitMate is a beginner-friendly, web-based fitness tracking platform designed to help people start their fitness journey, develop healthy habits, and improve their physical fitness.
 
-FitMate is a web-based fitness and running companion for college students, beginners, and people who want to build healthier exercise habits. Many beginners struggle to plan workouts, monitor running progress, and stay consistent because they use separate tools or do not know how to interpret activity data. FitMate brings these activities together in one easy-to-use website without switching between several different fitness apps.
+The platform allows users to log daily workouts, manually track running distance and duration, monitor fitness progress, and receive personalized workout recommendations using AI.
 
-Users can create an account, set fitness goals, and view a personal dashboard. Core features include a workout planner for home or gym exercises, a running tracker that displays the user's GPS route on an interactive map, distance and pace tracking, and automatic lap recording at a selected distance such as 400 metres or one kilometre. Users can save running sessions and review previous activity and progress.
+## 🎯 Problem Statement
 
-The AI feature will be an assistant that suggests beginner-friendly workout plans based on the user's goal, available time, and exercise preferences. FitMate is intended for general fitness support and will not diagnose or treat medical conditions. 
+Fitness beginners often struggle to maintain consistency, plan workouts, and monitor their physical activities. FitMate aims to provide a simple platform that combines workout logging, running activity tracking, progress monitoring, and AI-powered workout recommendations.
 
+## 👥 Target Audience
 
+- Fitness beginners.
+- College students.
+- Individuals who want to develop healthy habits.
+- People starting their fitness journey.
 
-Technology Stack
-•	Frontend: React.js, JavaScript and Tailwind CSS.
-•	Backend: Node.js and Express.js.
-•	Database: MongoDB.
-•	Progressive Web Application (PWA): Service workers and Web App Manifest for installability and app-like experience.
-•	Location Tracking: Browser Geolocation API.
-•	Map Integration: Not yet selected .
-•	Distance Calculation: Haversine formula.
-•	AI Integration: AI API for personalized fitness and workout recommendations.
-•	Deployment: Vercel for frontend hosting and a suitable Node.js hosting platform for backend services.
-The application will use GPS coordinates to calculate running distance and automatically record laps based on user-selected distance thresholds.
+## ✨ Core Features
 
+1. **User Authentication:** User registration, login, and profile management.
+2. **Workout Logging:** Record daily exercises and workout duration.
+3. **Running Tracker:** Manually enter running distance and duration.
+4. **Progress Dashboard:** Monitor weekly and monthly fitness progress.
+5. **AI Fitness Coach:** Generate personalized workout plans using Google Gemini API.
 
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Tailwind CSS | Styling and UI design |
+| Node.js | JavaScript runtime |
+| Express.js | Backend API development |
+| MongoDB | Database |
+| Google Gemini API | AI workout recommendations |
+| Git & GitHub | Version control |
+
+## 🤖 AI Integration
+
+FitMate will use the Google Gemini API to generate personalized workout recommendations based on users fitness goals preference and available workout time.
+
+## 🚀 Future Enhancements
+
+- GPS-based running tracking.
+- Interactive maps using Leaflet.js and OpenStreetMap.
+- Automatic lap detection.
+- Progressive Web App (PWA) support.
+- Advanced fitness analytics.
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- MongoDB
+
+### Frontend Setup
+
+```bash
+# Clone the repository
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+# Navigate to the frontend
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+### Backend Setup
+
+Backend setup instructions will be added when the backend module is implemented.
+
+## 🔒 Non-Clinical Disclaimer
+
+FitMate is intended for general fitness and wellness support only. It does not provide medical diagnosis, treatment, or professional medical advice.
+
+## 👨‍💻 Developer
+
+**Ayush Negi**
+
+Project: FitMate – AI-Powered Fitness Tracker
+
+Domain: Health & Wellness (Non-clinical)
